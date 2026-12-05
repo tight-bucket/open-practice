@@ -1,5 +1,6 @@
 {
  "venture": "Open Practice",
+ "purpose": "teaching and learning practical AI: what actually holds up when people try it at work",
  "per_day": 2,
  "per_run": 1,
  "hours": 48,
