@@ -1,0 +1,15 @@
+{
+ "venture": "Open Practice",
+ "per_day": 2,
+ "per_run": 1,
+ "hours": 48,
+ "brand_word": "open practice",
+ "queries": [
+  "learning to use ai",
+  "ai training for teachers",
+  "prompt engineering basics",
+  "ai literacy",
+  "teaching with ai"
+ ],
+ "_note": "Two replies a day maximum. The rail only joins conversations that are already happening, adds one thing, and never links or names the product."
+}
